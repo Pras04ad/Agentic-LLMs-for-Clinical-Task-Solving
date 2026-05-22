@@ -1,0 +1,45 @@
+{
+  "patient_001": {
+    "symptoms": "Chest pain, shortness of breath",
+    "vitals": "BP 140/90, HR 110",
+    "labs": "Elevated troponin",
+    "history": "Diabetes, smoking",
+    "ecg": "ST elevation",
+    "risk_factors": "high cardiac risk",
+    "expected": "myocardial infarction"
+  },
+  "patient_002": {
+    "symptoms": "Fever, cough, fatigue",
+    "vitals": "BP 120/80, HR 95",
+    "labs": "Elevated WBC",
+    "history": "Asthma",
+    "xray": "lung infiltration",
+    "risk_factors": "respiratory infection",
+    "expected": "pneumonia"
+  },
+  "patient_003": {
+    "symptoms": "Severe headache, dizziness, blurred vision",
+    "vitals": "BP 180/110, HR 85",
+    "labs": "Normal",
+    "history": "Hypertension",
+    "ct_scan": "possible hemorrhage",
+    "risk_factors": "stroke risk",
+    "expected": "stroke"
+  },
+  "patient_004": {
+    "symptoms": "Fatigue, pale skin, shortness of breath",
+    "vitals": "BP 110/70, HR 100",
+    "labs": "Low hemoglobin",
+    "history": "Poor diet",
+    "risk_factors": "nutritional deficiency",
+    "expected": "anemia"
+  },
+  "patient_005": {
+    "symptoms": "Wheezing, shortness of breath, chest tightness",
+    "vitals": "BP 125/85, HR 105",
+    "labs": "Normal",
+    "history": "Allergies",
+    "risk_factors": "asthma trigger",
+    "expected": "asthma"
+  }
+}
